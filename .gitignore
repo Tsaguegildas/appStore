@@ -1,0 +1,14 @@
+# MySQL Datenbankdateien - niemals in Git!
+**/mysql/
+
+# Maven Build-Ordner
+**/target/
+
+# IntelliJ Projektdateien
+.idea/
+**/*.iml
+
+# Logs
+**/*.log
+
+**/data/
